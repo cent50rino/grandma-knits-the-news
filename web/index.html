@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grandma Knits the News</title>
+<meta name="description" content="An AI grandma who reads the news every morning and knits the ugliest sweater she can about it.">
+<meta property="og:title" content="Grandma Knits the News">
+<meta property="og:description" content="She reads the headlines. She picks one. She knits the ugliest sweater she can about it.">
+<meta property="og:image" content="https://grandma.northbeam-studio.workers.dev/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23d9185b'/><path d='M4 12c8-6 16-6 24 0M3 18c9-6 17-6 26 0M6 24c7-5 13-5 20 0' stroke='%23fff' stroke-width='2' fill='none'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bulbs" aria-hidden="true"></div>
+<header>
+  <h1><span>Grandma</span> <span>Knits the News</span></h1>
+  <p>Every morning she reads the headlines, picks one, and knits the ugliest sweater she can about it.</p>
+</header>
+
+<main>
+  <section class="room" aria-label="Today's sweater">
+    <div class="left">
+      <article class="tv">
+        <div class="screen"><p class="ch" id="src">CH 3</p><h2 id="headline">Warming up the television…</h2><a id="link" hidden target="_blank" rel="noopener">Read the real story</a></div>
+        <div class="knobs" aria-hidden="true"><i></i><i></i><b></b></div>
+      </article>
+      <svg class="gran" id="gran" viewBox="0 0 360 330" role="img" aria-label="Grandma knitting in her rocking chair">
+        <g class="rock">
+          <path d="M40 300 Q180 340 330 296" fill="none" stroke="#5b2d10" stroke-width="13" stroke-linecap="round"/>
+          <path d="M250 300 L286 60 M206 306 L228 210 M96 306 L104 226" stroke="#7a3f18" stroke-width="13" stroke-linecap="round"/>
+          <path d="M262 70 q40 -26 48 8 l-22 150 -46 2z" fill="#8a4a1e"/><path d="M272 88 l-16 128 M288 86 l-17 132" stroke="#5b2d10" stroke-width="4"/>
+          <path d="M96 226 L250 222" stroke="#7a3f18" stroke-width="14" stroke-linecap="round"/>
+          <path d="M112 216 Q104 292 76 300 h72 q8 -44 60 -50z" fill="#5a2a82"/><path d="M84 296 q-26 2 -26 14 h60 v-14z" fill="#e85c9c"/><circle cx="70" cy="298" r="8" fill="#fff"/>
+          <path d="M148 226 Q136 130 196 118 Q262 122 258 226z" fill="#d9185b"/><path d="M148 226 q-2 -30 4 -52 q50 22 104 0 q4 24 2 52z" fill="#1fb5a8"/><g fill="#ffe14a"><circle cx="166" cy="196" r="6"/><circle cx="190" cy="205" r="6"/><circle cx="216" cy="205" r="6"/><circle cx="242" cy="196" r="6"/></g>
+          <g class="head"><circle cx="196" cy="30" r="21" fill="#e9e6ef"/><path d="M178 26 q18 12 36 0" stroke="#bdb7cc" stroke-width="3" fill="none"/><path d="M146 84 Q140 34 196 34 Q252 36 246 88 Q250 60 226 58 Q170 52 160 62 Q148 66 146 84z" fill="#f3f1f7"/><ellipse cx="195" cy="86" rx="43" ry="45" fill="#f4c9a4"/><path d="M150 82 Q150 46 196 46 Q242 48 241 84 Q226 58 196 60 Q164 58 150 82z" fill="#f3f1f7"/><circle cx="168" cy="102" r="10" fill="#f09a8c" opacity=".8"/><circle cx="222" cy="102" r="10" fill="#f09a8c" opacity=".8"/>
+          <g fill="#dff3ff" stroke="#c81d5e" stroke-width="4"><circle cx="176" cy="84" r="16"/><circle cx="214" cy="84" r="16"/></g><path d="M192 82 q3 -4 6 0" stroke="#c81d5e" stroke-width="4" fill="none"/><g class="eyes"><circle cx="175" cy="88" r="4.6"/><circle cx="213" cy="88" r="4.6"/></g><path id="mouth" d="M182 114 q13 9 26 0" stroke="#a3354b" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M190 96 q5 8 10 0" stroke="#c98b63" stroke-width="3" fill="none"/></g>
+          <path d="M112 196 q30 -22 78 -4 l-4 60 q-30 34 -74 8z" id="wip" fill="#22a34a"/><path d="M112 210 h76 M110 226 h77 M110 242 h76" stroke="#ffe14a" stroke-width="5" stroke-dasharray="7 6"/>
+          <g class="n1"><path d="M96 158 L176 204" stroke="#dfe3ea" stroke-width="6" stroke-linecap="round"/><circle cx="95" cy="157" r="7" fill="#ffb400"/></g><g class="n2"><path d="M206 152 L124 206" stroke="#dfe3ea" stroke-width="6" stroke-linecap="round"/><circle cx="207" cy="151" r="7" fill="#ffb400"/></g>
+          <path d="M246 148 Q262 206 176 202" stroke="#d9185b" stroke-width="23" fill="none" stroke-linecap="round"/><circle cx="174" cy="202" r="13" fill="#f4c9a4"/><path d="M156 146 Q112 180 126 202" stroke="#b30f49" stroke-width="22" fill="none" stroke-linecap="round"/><circle cx="127" cy="204" r="13" fill="#f4c9a4"/>
+        </g>
+        <path d="M112 254 Q60 262 52 300" stroke="#22a34a" stroke-width="4" fill="none"/><g class="ball"><circle cx="42" cy="304" r="22" fill="#22a34a"/><path d="M24 296 q18 -14 36 2 M22 308 q20 -14 40 0 M32 286 q-8 18 6 38" stroke="#0f6b2c" stroke-width="3" fill="none"/></g>
+      </svg>
+    </div>
+
+    <figure class="hang">
+      <svg viewBox="0 0 400 74" class="hanger" aria-hidden="true"><path d="M200 44 V30 q22 -4 18 -18 q-8 -14 -26 -2" fill="none" stroke="#b9bec8" stroke-width="6" stroke-linecap="round"/><path d="M90 74 L200 42 L310 74" fill="none" stroke="#a4703a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <canvas id="big" role="img" aria-label="The sweater"></canvas>
+      <figcaption id="name"></figcaption>
+      <div class="acts"><button id="again" type="button">Watch her knit it</button><button id="save" type="button">Save the picture</button><button id="talk" type="button">Hear Grandma</button></div>
+    </figure>
+
+    <div class="right">
+      <blockquote class="says" id="says">Hold on, dear. I am looking for my glasses.</blockquote>
+      <div class="meter"><h3>Ugly-O-Meter</h3><div class="dial"><i id="needle"></i><b id="score">0</b></div><ul id="parts"></ul></div>
+      <div class="label"><h3>Care label</h3><p id="care"></p></div>
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <form id="ask">
+      <h2>Get one of your own</h2>
+      <label for="about">Tell Grandma one thing about you or your day.</label>
+      <div class="row"><input id="about" name="about" maxlength="200" minlength="3" required autocomplete="off" placeholder="My cat learned to open the fridge"><button>Knit me one</button></div>
+      <p class="hint" id="status" role="status">It takes her about a minute. Please leave out names and private things: anyone with the link can see it.</p>
+    </form>
+    <div class="card"><h2>How she made it</h2><ol id="steps"></ol></div>
+  </section>
+
+  <section class="wall"><h2>The Wall of Regret</h2><p>She has kept every single one.</p><div id="wall"></div></section>
+</main>
+
+<footer>
+  <p>Grandma is an AI agent. She lives on a <a href="https://fly.io/sprites">Fly.io Sprite</a>, wakes up on her own each morning, and thinks through a Sprites connector, so she never holds a key. Built for Fly.io Hack-mas by Northbeam, with AI. <a href="/code/">See her pattern (the code)</a>.</p>
+  <p>Headlines belong to the newspapers they link to. Little pictures: <a href="https://github.com/jdecked/twemoji">Twemoji</a>, CC-BY 4.0. Not affiliated with any newspaper.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
